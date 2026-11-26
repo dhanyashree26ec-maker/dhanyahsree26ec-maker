@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" width="100%" alt="Dhanya Shree - VLSI Portfolio Banner">
+  <img src="banner.jpeg" width="100%" alt="Dhanya Shree - VLSI Portfolio Banner">
 </p>
 Hi, I'm Dhanya Shree!
 
