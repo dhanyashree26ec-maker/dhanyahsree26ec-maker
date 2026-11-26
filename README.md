@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.png" width="100%" alt="Dhanya Shree - VLSI Portfolio Banner">
+</p>
 Hi, I'm Dhanya Shree!
 
 Electronics and Communication Engineering | Aspiring VLSI Engineer
