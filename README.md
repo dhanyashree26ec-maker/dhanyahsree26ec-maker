@@ -32,6 +32,7 @@ Projects
 Certifications
 
 - NPTEL – VLSI Design Flow: RTL to GDS
+- PCB Design and Fabrication - Hands on Workshop
 
 Currently Learning
 
